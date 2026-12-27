@@ -1,0 +1,19 @@
+{
+  "name": "余白 | 記憶と感情のタイムカプセル",
+  "short_name": "余白",
+  "description": "今日の記憶を綴る、深夜のデジタルノート",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b12",
+  "theme_color": "#11101a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
